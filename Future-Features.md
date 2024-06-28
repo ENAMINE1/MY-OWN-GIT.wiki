@@ -1,13 +1,7 @@
 
-#### 2. **Future Features**
-Create a page to list and encourage contributions to future features.
+# 2. **Future Features**
 
-**Title:** Future Features
-
-**Content:**
-
-```markdown
-# Future Features 🚀
+## Future Features 🚀
 
 We are actively looking for contributions to implement the following features:
 
@@ -17,6 +11,6 @@ We are actively looking for contributions to implement the following features:
 4. **git-branch**: Manage branches.
 5. **git-checkout**: Switch branches or restore working tree files.
 
-If you're interested in contributing, please refer to the [Contributing](https://github.com/ENAMINE1/MY-OWN-GIT/wiki/Home#contributing) section for guidelines.
+If you're interested in contributing, please refer to the [Contributing](https://github.com/ENAMINE1/MY-OWN-GIT?tab=readme-ov-file#contributing-) section for guidelines.
 
 Your contributions are highly valued and will help make this project even better! 🌟
