@@ -43,3 +43,16 @@ Folder structure till now.
 │
 └── Welcome.txt
 ```
+
+# Completed Features ✅
+
+The following features have been successfully implemented in the MY OWN GIT project:
+
+1. **ls-tree**: List the contents of a tree object.
+2. **cat-file**: Provide content or type and size information for repository objects.
+3. **init**: Initialize a new repository.
+4. **hash-object**: Compute the object ID and optionally create a blob from a file.
+5. **write-tree**: Write the current index to the repository.
+6. **commit-tree**: Create a new commit object.
+
+These features form the core functionalities of our git_2.0 tool. We appreciate any feedback or suggestions for improvement. Thank you for your contributions!
