@@ -10,6 +10,7 @@ The tool includes several commands such as `init`, `add`, `commit`, and `clone`.
 Here is an in-depth guide on the internals of the `.git` folder: [What is in that .git directory? 🤯](https://link.to/guide). It's recommended to go through this blog to understand the internal workings of the `.git` folder.
 
 Folder structure till now.
+```
 .
 ├── CMakeCache.txt
 ├── cmake_install.cmake
